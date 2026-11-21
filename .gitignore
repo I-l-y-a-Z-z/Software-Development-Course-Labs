@@ -1,5 +1,5 @@
 # Generated files
-out/
+**/out/
 build/
 target/
 .gradle/
@@ -20,6 +20,11 @@ target/
 
 # Plain Java modules are shared; Gradle generates its own module files.
 /Lab2-Java/arrays-cs-project/**/*.iml
+
+# Lecture slide decks (assignment PDFs remain versioned).
+*.ppt
+*.pptx
+*[Ll]ecture*.pdf
 
 # Local files
 /.local-backups/
