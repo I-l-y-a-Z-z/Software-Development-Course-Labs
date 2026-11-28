@@ -1,6 +1,6 @@
 # Software Development Course Labs
 
-Java coursework for Labs 2–8. Requires **JDK 17**.
+Java coursework for Labs 2–9. Requires **JDK 17**.
 
 | Folder | Topics |
 | --- | --- |
@@ -11,6 +11,7 @@ Java coursework for Labs 2–8. Requires **JDK 17**.
 | `Lab6-Java` | ArrayList, LinkedList, stacks, and queues |
 | `Lab7-Java` | Interfaces and linked data structures |
 | `Lab8-Java` | Generics, lambdas, and collections |
+| `Lab9-Java` | JDBC, MySQL orders, and transactions |
 
 ## Run
 
@@ -26,6 +27,9 @@ bash Lab8-Java/run.sh exercise1
 Use `exercise1` through `exercise5`, or one of these collections challenges:
 `collections.cardgame`, `collections.setoperations`, `collections.theatre`,
 `collections.adventure`, or `collections.inventory`.
+
+For Lab 9, follow [the database setup instructions](Lab9-Java/README.md), then run
+`bash Lab9-Java/run.sh` and choose insert or delete from the menu.
 
 Assignment PDFs are kept in the lab folders. Generated `out/` folders are ignored
 by Git.
